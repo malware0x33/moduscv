@@ -1,7 +1,7 @@
 # ModusCV implementation changelog
 
 Version 0.1.0
-Release status = Unreleased.
+Release status = Released
 
 # Board detection and coordinates
 
