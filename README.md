@@ -73,11 +73,11 @@ The supplied CEE configuration uses engine.name: cee and engine.cee.elo: 2800. S
 
 The CEE process loads models/cee/uci-bridge.js through Node.js. That bridge loads models/cee/explanation-engine.js and models/cee/explanation-engine.wasm. RUN_SEARCH returns candidate evaluations, after which classification supplies move grades. The bundled CEE reports Torch search. EvalSourceEngine=Komodo names an evaluation source and does not establish that a separate Komodo search backend is available.
 
-I treat CEE's player rating as metadata. Its effect on search strength is unverified, so depth and time provide the explicit search controls.
+CEE's player rating is metadata. Its effect on search strength is unverified, so depth and time provide the explicit search controls.
 
 Preset mode requires engine.cee.depth_limit to be null and engine.cee.strength to be fast, standard, deep or maximum. The -d or -s option overrides the configured mode for one run.
 
-I control move grade selection through engine.cee.grade_probabilities. The supplied ranges are Best 10 to 18, GreatFind 6 to 12, Excellent 18 to 24, Brilliant 10 to 18 and Good 36 to 48. For each position, the selector draws percentages within these ranges with a total of 100. It then samples a grade and uses the first candidate bearing that grade. When a grade has no candidate, its weight is redistributed across the available grades.
+You can control move grade selection through engine.cee.grade_probabilities. The supplied ranges are Best 10 to 18, GreatFind 6 to 12, Excellent 18 to 24, Brilliant 10 to 18 and Good 36 to 48. For each position, the selector draws percentages within these ranges with a total of 100. It then samples a grade and uses the first candidate bearing that grade. When a grade has no candidate, its weight is redistributed across the available grades.
 
 The lower endpoints must total no more than 100, and the upper endpoints must total at least 100. Book moves and forced replies remain eligible when none of the five configured grades appears. If the initial candidates have no usable grade, the application checks up to eight additional legal moves. A continued failure produces a position and grade diagnostic. The -gc option selects the older grade priority rule for that run.
 
@@ -94,8 +94,6 @@ For pawn promotion, OpenCV identifies the queen selection and checks the resulti
 When CEE stops responding, the application restarts the process and retries the request once. A second failure is reported. Empty or illegal engine output also has a retry limit. The diagnostic identifies the position or affected squares, allowing the screen state to be checked before another run.
 
 Attachment through -nl requires the intended Chess.com window to be available. Messages such as no board or waiting for a clear opening position indicate that the detector has not accepted the current view. The whole board must be visible. A detected result box blocks move delivery and, with -cl enabled, permits the new game click.
-
-Development testing requires the regression suite and its image fixtures. From a development checkout containing those files, run:
 
 .\.venv\Scripts\python.exe -m pip install pytest
 .\.venv\Scripts\python.exe -m pytest -q
