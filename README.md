@@ -1,6 +1,6 @@
 ModusCV by jag
 
-I use ModusCV 0.1.0 to control a Chess.com board in Chrome from OpenCV observations. The application converts board pixels into a tracked chess position, requests a move from the configured engine and delivers the source and destination clicks. It confirms the resulting position before advancing its internal state. Board orientation determines whether the controlled side is White or Black.
+ModusCV 0.1.0 is a bot used to control a Chess.com board in Chrome from OpenCV observations. The application converts board pixels into a tracked chess position, requests a move from the configured engine and delivers the source and destination clicks. It confirms the resulting position before advancing its internal state. Board orientation determines whether the controlled side is White or Black.
 
 Original ModusCV material owned by jag is covered by LICENCE.txt. It permits free educational use and modification, with free redistribution under the same terms. Selling copies, charging for access or including that material in a paid software product requires separate written permission.
 
