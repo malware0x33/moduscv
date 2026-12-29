@@ -95,7 +95,4 @@ When CEE stops responding, the application restarts the process and retries the 
 
 Attachment through -nl requires the intended Chess.com window to be available. Messages such as no board or waiting for a clear opening position indicate that the detector has not accepted the current view. The whole board must be visible. A detected result box blocks move delivery and, with -cl enabled, permits the new game click.
 
-.\.venv\Scripts\python.exe -m pip install pytest
-.\.venv\Scripts\python.exe -m pytest -q
-
 The suite covers startup recognition and board geometry, with cases for move recovery and promotions. Configuration tests check engine selection and invalid settings. Protocol analysis is in docs/cee-investigation.md. Live match validation also depends on browser visibility and capture quality.
