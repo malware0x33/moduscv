@@ -1,0 +1,132 @@
+{
+  "wasm_sha256": "b94aaeec32ee0458aeba42a9d431a15f37c16740c030868c691c0697b3203373",
+  "glue_sha256": "46761f54ffdd6550b3fe90553e3c13d1a49828b3c44b680845afcc20c0666c70",
+  "uci_handshake": {
+    "uciok": true,
+    "readyok": true
+  },
+  "starting_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "observations": [
+    {
+      "request_hex": "0a0518ac022004",
+      "engine_id_field": "omitted",
+      "response_hex": "0a700a0c0a020848100f180b30d0b5011204080c101c1204083410241204080b101b12040833102b12040807101612040835102d1204080d10151204083f102e1204080210131204083e102c12040806100d120e083d103f2a08083d103f1840203e120e080510072a0808051007180820060a5c0a0c0a020848100f180b3084ea011204080d101d12040835102d1204080c101c1204083410241204081d10251204083310231204080b10131204083a102b1204080710161204083c10211204081c10231204083e10231204080610140a8e010a0c0a02082c1011180b3080e8021204080710161204083410241204080c101c1204083f102e1204080b101b12040835102d1204080f10171204083e103512040806100f120e083d103f2a08083d103f1840203e120e080510072a08080510071808200612040833102b1204080210131204083a10341204080410121204083110211204080610041204083c102a0a720a0c0a0208261010180b30a88b021204080b101b1204083510251204080f10171204083f102e12040806100f12040833102b1204080c101c12040825101c12040804101c1204083e1035120408071016120e083d103f2a08083d103f1840203e1204080210131204083410241204081b1024150000803f2225656e67696e653a20546f726368206d61737465722d32303236303932352d38376565323561",
+      "decoded": {
+        "evaluations": [
+          {
+            "score_centipawns_white": 36,
+            "depth": 15,
+            "engine": 11,
+            "variation_rank": null,
+            "nodes": 23248,
+            "pv": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "e7e6",
+              "e2e3",
+              "g8f6",
+              "b1c3",
+              "f8d6",
+              "f1e2",
+              "e8g8",
+              "e1g1"
+            ]
+          },
+          {
+            "score_centipawns_white": 36,
+            "depth": 15,
+            "engine": 11,
+            "variation_rank": null,
+            "nodes": 29956,
+            "pv": [
+              "e2e4",
+              "e7e6",
+              "d2d4",
+              "d7d5",
+              "e4e5",
+              "c7c5",
+              "c2c3",
+              "b8c6",
+              "g1f3",
+              "d8a5",
+              "d4c5",
+              "f8c5",
+              "f1d3"
+            ]
+          },
+          {
+            "score_centipawns_white": 22,
+            "depth": 17,
+            "engine": 11,
+            "variation_rank": null,
+            "nodes": 46080,
+            "pv": [
+              "g1f3",
+              "d7d5",
+              "d2d4",
+              "g8f6",
+              "c2c4",
+              "e7e6",
+              "g2g3",
+              "f8e7",
+              "f1g2",
+              "e8g8",
+              "e1g1",
+              "c7c6",
+              "b1c3",
+              "b8d7",
+              "d1b3",
+              "a7a5",
+              "f1d1",
+              "d8b6"
+            ]
+          },
+          {
+            "score_centipawns_white": 19,
+            "depth": 16,
+            "engine": 11,
+            "variation_rank": null,
+            "nodes": 34216,
+            "pv": [
+              "c2c4",
+              "e7e5",
+              "g2g3",
+              "g8f6",
+              "f1g2",
+              "c7c6",
+              "d2d4",
+              "e5d4",
+              "d1d4",
+              "f8e7",
+              "g1f3",
+              "e8g8",
+              "b1c3",
+              "d7d5",
+              "c4d5"
+            ]
+          }
+        ],
+        "progress": 1,
+        "aborted": false,
+        "logs": [
+          "engine: Torch master-20260925-87ee25a"
+        ]
+      }
+    },
+    {
+      "engine_id": 9,
+      "strength": 4,
+      "request_hex": "0a04080220021a0208043009",
+      "error_raw": "{\"code\":\"API\",\"message\":\"API_ERROR: CEE_Run: run_search: unable to get engine: cannot borrow engine: no engine with id 9 was added to any pool\",\"key\":\"run_search_lib.h | virtual void TEP::api::SearchFeatureBase<chesscom::explanation_engine::v1::RunSearchRequest, chesscom::explanation_engine::v1::RunSearchResponse>::run_impl(MessageStream &) | unable to get engine: {}\",\"source\":\"7a94cbd4 | src/features/run_search_lib.h:208\",\"cee_version\":\"1.211.5\"}"
+    },
+    {
+      "engine_id": 11,
+      "strength": 4,
+      "request_hex": "0a04080220021a020804300b",
+      "error_raw": "{\"code\":\"API\",\"message\":\"API_ERROR: CEE_Run: run_search: unable to get engine: cannot borrow engine: no engine with id 11 was added to any pool\",\"key\":\"run_search_lib.h | virtual void TEP::api::SearchFeatureBase<chesscom::explanation_engine::v1::RunSearchRequest, chesscom::explanation_engine::v1::RunSearchResponse>::run_impl(MessageStream &) | unable to get engine: {}\",\"source\":\"7a94cbd4 | src/features/run_search_lib.h:208\",\"cee_version\":\"1.211.5\"}"
+    }
+  ]
+}

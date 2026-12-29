@@ -1,0 +1,25 @@
+# Change engine.name to maia3 to use the ONNX model.
+# Komodo needs a separate UCI executable because its excluded from CEE and disables it :(
+# The bundled CEE WASM currently runs Torch search; its internal Komodo path is unsupported.
+capture: stream  # stream sends live Chrome frames to OpenCV; screenshot uses MSS. [*} Recommended to use stream
+move_time_ms: [300, 600]  # Vary the engine search budget between these limits each turn.
+engine:
+  name: cee
+  cee:
+    elo: 2800
+    depth_limit: 16     # Stops at depth 16 or the configured move-time cap, whichever comes first.
+    strength: null      # Optional preset mode: fast, standard, deep, or maximum. Set depth_limit to null first.
+    # Each [minimum, maximum] is a percentage. On each position the five
+    # sampled percentages add to 100. Missing grades are redistributed.
+    grade_probabilities:
+      Best: [10, 18]        # 10% to 18%
+      GreatFind: [6, 12]   # 6% to 12%
+      Excellent: [18, 24]  # 18% to 24%
+      Brilliant: [10, 18]  # 10% to 18%
+      Good: [36, 48]       # 36% to 48%
+  maia3:
+    model_dir: models/maia3
+    self_elo: 3500
+    opponent_elo: 1500
+  komodo:
+    executable: null

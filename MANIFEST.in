@@ -1,0 +1,4 @@
+include LICENCE.txt
+include config.yaml
+recursive-include models/cee *
+recursive-include models/maia3 *

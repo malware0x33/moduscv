@@ -1,0 +1,41 @@
+{
+  "checkpoint": {
+    "repository": "UofTCSSLab/Maia3-5M",
+    "revision": "b6559de2398d7140b985f28fd2c19fb5e47ddabe",
+    "sha256": "ba14208b2992d85502f5fb501934abf6aaaeb355e9f3fdf90e326911f562524f"
+  },
+  "contract": {
+    "history_positions": 8,
+    "inputs": [
+      "tokens",
+      "self_elos",
+      "opponent_elos"
+    ],
+    "max_batch": 16,
+    "outputs": [
+      "move_logits",
+      "value_logits",
+      "ponder_logits"
+    ]
+  },
+  "graph": {
+    "file": "maia3-5m.onnx",
+    "format": "onnx",
+    "opset": 18,
+    "sha256": "d670de99cf8842b26d5d6e86c05050e4195ba10ece43052e9a9358b35043f0bb",
+    "size": 23298679
+  },
+  "license": "AGPL-3.0",
+  "model_id": "maia3-5m",
+  "schema": 1,
+  "toolchain": {
+    "onnxruntime": "1.23.2",
+    "torch": "2.15.0+cpu"
+  },
+  "vocabulary": {
+    "count": 4352,
+    "file": "move-vocabulary-v1.txt",
+    "sha256": "d72673454ef019531efbab5406c4a95aad950dfd85b9883029ea1562a03dca79",
+    "version": "maia3-moves-v1"
+  }
+}

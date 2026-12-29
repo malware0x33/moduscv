@@ -1,0 +1,22 @@
+ModusCV educational use and no sale licence
+Version 1.0
+
+Copyright (c) 2026 jag.
+
+This licence applies only to original ModusCV source code, documentation, configuration and other material for which jag holds copyright and provides this licence. That material is called the Covered Material below.
+
+You may use, copy, study and modify the Covered Material without paying a licence fee for personal learning, teaching, academic study or non-commercial research. You may share original or modified copies for those purposes at no charge, subject to the following conditions.
+
+Every shared copy must retain the copyright notice and this licence. Modified copies must identify that changes were made and must not imply endorsement by the original author. Recipients must receive the same permissions and restrictions for the Covered Material.
+
+You must not sell, rent or charge for copies of the Covered Material or modified versions of it. You must not charge for access to it, offer it through a paid hosted service, or include it as part of a paid software product. A sale or access charge is prohibited even when the Covered Material has been renamed, repackaged or modified.
+
+Use outside the educational and research purposes stated above, or any sale or paid distribution of the Covered Material, requires separate written permission from the relevant copyright holder. No other copyright permission is granted by this licence.
+
+Third-party software, models, engine binaries and assets are excluded from the Covered Material. Their own licences and notices continue to apply. This licence does not replace those terms or restrict rights granted by them. Distribution of a combined work requires compliance with every applicable licence and is not authorised merely by this grant.
+
+In this project, python-chess and chess identify their licence as GPL version 3 or later. The Maia3 manifest specifies AGPL version 3. The no sale restriction in this document does not apply to those third-party materials. The bundled CEE files are also excluded. Their inclusion does not establish a right to redistribute them.
+
+The Covered Material is provided as is, without warranties of merchantability, fitness for a particular purpose or non-infringement, to the extent permitted by applicable law. Copyright holders and contributors are not liable for claims, loss or damage arising from its use or distribution, to the extent permitted by law. Nothing in this licence excludes rights or liabilities that applicable law does not permit to be excluded.
+
+Permission under this licence terminates if you breach its conditions. Further use or distribution then requires written permission from the copyright holder, except where another applicable licence or law independently permits it. Termination does not remove rights independently granted for third-party material.

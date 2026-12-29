@@ -1,0 +1,5 @@
+* text=auto eol=lf
+models/** -text
+*.wasm binary
+*.onnx binary
+*.png binary
